@@ -110,7 +110,7 @@ class B6NgramReranker:
         self.top_k = top_k
         self.lambd = lambd
         # Reuse the production phonetic table and filler filter.
-        from demo_live.voice import _FILLERS, _PHONETIC_MAP
+        from voice_correction._vocab import _FILLERS, _PHONETIC_MAP
         self._phonetic = _PHONETIC_MAP
         self._fillers = _FILLERS
 

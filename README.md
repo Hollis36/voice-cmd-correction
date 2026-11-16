@@ -9,6 +9,11 @@ Companion code for the workshop paper submitted to CoRL 2026.
 ```bash
 pip install "voice-cmd-correction[figures] @ git+https://github.com/Hollis36/voice-cmd-correction"
 
+# The benchmarks also score parse accuracy with the command parser of
+# newton-vla-demo; put its source on the path (no install needed):
+git clone --depth 1 https://github.com/Hollis36/newton-vla-demo
+export PYTHONPATH=$PWD/newton-vla-demo
+
 # Synthetic benchmark (Table 1 + B6 extended)
 python -m voice_correction.eval_with_b6
 

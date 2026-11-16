@@ -15,8 +15,8 @@ from collections.abc import Iterable
 from dataclasses import dataclass, field
 from typing import Protocol
 
-from demo_live.voice import _PHONETIC_MAP as HAND_PHONETIC_MAP
-from demo_live.voice import _VOCAB as DEMO_VOCAB
+from voice_correction._vocab import _PHONETIC_MAP as HAND_PHONETIC_MAP
+from voice_correction._vocab import _VOCAB as DEMO_VOCAB
 
 # ============================================================================
 # Context — container for method-specific learned state.
