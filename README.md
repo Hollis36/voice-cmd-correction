@@ -4,6 +4,9 @@
 
 Companion code for the workshop paper submitted to CoRL 2026.
 
+- **Try it in your browser:** [huggingface.co/spaces/phamduckhanh/voice-cmd-correction](https://huggingface.co/spaces/phamduckhanh/voice-cmd-correction) (runs locally via Pyodide, no install).
+- **Where it is used:** the voice-input layer of [newton-vla-demo](https://github.com/Hollis36/newton-vla-demo), a classroom robot-arm demo on NVIDIA Newton ([browser demo](https://huggingface.co/spaces/phamduckhanh/newton-vla-demo)). This repository studies that layer in isolation, and its benchmarks score parse accuracy with newton-vla-demo's command parser.
+
 ## Reproduce in < 15 seconds
 
 ```bash
